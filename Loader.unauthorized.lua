@@ -1,4 +1,4 @@
--- protected by Air Obfuscator | Ultra (6-layer, flattened)
+-- protected by Air Obfuscator | unauthorized reverse engineer.
 local x23b57fb = "xtwkdqwam"
 local x7860a9 = "ejkmtmjv"
 local x198923 = ((((54248 ^ 7) + 16916) * 0) + 75963041)
